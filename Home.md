@@ -11,7 +11,7 @@
 ## Installation:
 ``` None ```
 
-## contributors:
+## Contributors:
 Dongheng Li
 
 Pengcheng Yan
