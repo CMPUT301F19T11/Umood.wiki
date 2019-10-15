@@ -2,8 +2,8 @@
 
 ## Color:
 | Emotion | Color
-|---      |---
-| Sad     | Blue
+|---      |---  
+| Sad     | Blue 
 | Happy   | Yellow
 | Boring  | Purple
 | Anxious | Red
@@ -14,4 +14,6 @@
 ## Configuration:
 
 Andriod Studio 3.5
+
+
 minSdkVersion 16
