@@ -3,12 +3,12 @@
 ## Color:
 | Emotion | Color
 |---      |---  
-| Sad     | Blue 
-| Happy   | Yellow
-| Boring  | Purple
-| Anxious | Red
-| Fearful | Gray
-| Depressed | Cyan
+| Sad       | Blue 
+| Happy     | Yellow
+| Boring    | Purple
+| Anxious   | Pink
+| Fearful   | Cyan
+| Angry     | Red
 
 
 ## Configuration:
