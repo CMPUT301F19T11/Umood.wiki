@@ -2,7 +2,7 @@
 | Terminology           | Description
 | ----                  | ----      
 | Following             | The person who gave you the permission to see his/her most recent mood event.
-| Follower              | The person who can see your most recent mood event.
+| Follower              | The person who have the permission to see your most recent mood event.
 | Umood                 | Umood is the name of our app. Umood allow all participants to post and share their emotion here. Also, it provides a interactive map to track your 
 | Mood Event            | User can add and share their mood events. An mood event contains date, time, emotion, reason, socialSituation, location
 | User                  | The person who have already signed up from our app.
