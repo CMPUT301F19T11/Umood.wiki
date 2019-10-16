@@ -8,8 +8,8 @@
 | User                  | The person who have already signed up from our app.
 | Username              | Every user has a unique username, and it should be less than 15 characters.    
 | ID | as known as username, see username.
-| Profile               | There is a unique profile for each user. The profile displays the user's username, avatar, as weel as the number of posts, following and follower.
+| Profile               | There is a unique profile for each user. The profile displays the user's username, avatar, as well as the number of posts, following and follower.
 | Following List        |  A list of people who follow you. See Following 
 | Map                   |  An interactive map which can display your past mood event or your following's mood event
-| Emotional State               | There are 6 emotional states on our app: Happy, Sad, Fear, Angry, Boring and Anxious. Each emotional state has a correspondding color. Users have to select a emotional state when they want to add an new mood event
+| Emotional State       | There are 6 emotional states on our app: Happy, Sad, Fear, Angry, Boring and Anxious. Each emotional state has a corresponding color. Users have to select a emotional state when they want to add an new mood event
 
