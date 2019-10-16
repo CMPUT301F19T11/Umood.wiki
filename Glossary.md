@@ -4,8 +4,12 @@
 | Following             | The person who gave you the permission to see his/her most recent mood event.
 | Follower              | The person who can see your most recent mood event.
 | Umood                 | Umood is the name of our app. Umood allow all participants to post and share their emotion here. Also, it provides a interactive map to track your 
+| Mood Event            | User can add and share their mood events. An mood event contains date, time, emotion, reason, socialSituation, location
 | User                  | The person who have already signed up from our app.
 | Username              | Every user has a unique username, and it should be less than 15 characters.    
+| ID | as known as username, see username.
 | Profile               | There is a unique profile for each user. The profile displays the user's username, avatar, as weel as the number of posts, following and follower.
-| Following List       | A list of people who follow you. See Following 
-| Map                  | An interactive map which can display your past mood event or your following's mood event.
+| Following List        |  A list of people who follow you. See Following 
+| Map                   |  An interactive map which can display your past mood event or your following's mood event
+| Emotional State               | There are 6 emotional states on our app: Happy, Sad, Fear, Angry, Boring and Anxious. Each emotional state has a correspondding color. Users have to select a emotional state when they want to add an new mood event
+
