@@ -22,4 +22,5 @@
 | Post | None
 | Friend Request | None
 | Add Following | None
+| Mood History | None
 
