@@ -20,4 +20,6 @@
 | Setting | None
 | Feeds | None
 | Post | None
+| Friend Request | None
+| Add Following | None
 
