@@ -11,4 +11,7 @@
 | History filter | 3 | Low | User can filter mood history by select a particular emotional state and only display them |
 | Follow users' mood event | 8 | High | Users can follow other users most one recent mood event. Follow means a user can track or see another user’s recent mood events |
 | Follow permission | 8 | High | Permission is needed for follow or track a user’s recent mood events. If not permitted, users cannot follow other users' mood event.|
-| Follow permission passed | 8 | High | After permission, I have a list of my followed users’ most recent mood events, and it is sorted by date and time with the earliest on the top
+| Follow permission passed | 8 | High | After permission, I have a list of my followed users’ most recent mood events, and it is sorted by date and time with the earliest on the top|
+| Attach location | 8 | Medium | A location can be attached to a mood event (optional) |
+| Mood events display on map | 8 | Medium | Display emotional states or emoticons from mood events history that have locations on map|
+| Followed mood events display on map | 8 | Medium | Show all emotional states or emoticons (that are located) and usernames from my followed user's mood event. |
