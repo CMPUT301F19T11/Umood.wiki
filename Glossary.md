@@ -19,4 +19,5 @@
 | Emotion Usage Chart | None
 | Setting | None
 | Feeds | None
+| Post | None
 
