@@ -1,6 +1,6 @@
 | Feature |rationale  | Story Points | Risk Level 
 |--- |--- |--- |--- |
-| Add a mood event | User add a mood event to the database and display on the app, a mood event contains date, time, emotional state, optional social situation, optional reason and location. This mood event should be added to mood history, so that user could find the date time and locate for every mood. | 4 | Medium 
+| Add a mood event | User add a mood event to the database and display on the app, a mood event contains date, time, emotional state, optional social situation, optional reason and location. This mood event should be added to mood history, so that user could find the date time and location for every mood. | 4 | Medium 
 | Emoticons of moods |  For each mood event, emoticons of different moods with different colors are needed to distinguish moods in ANY view. For example, a smiley face icon for happy mood and a red angry face icon for mad mood.So that the user can clearly judge the meaning of the expression  |4 | Medium |
 | View mood events | Mood events only shows required information, which means mood events list are not showing in all details. All details of a mood events must be shown after a click or certain actions.(The default of mood list is not all detailed)  | 4 | Medium
 | Delete and edit mood event | Every mood event can be delete and edit of all details |4 | Medium
