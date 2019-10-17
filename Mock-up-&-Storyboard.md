@@ -4,7 +4,7 @@
 ## Mockup
 ![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Login%20Screen.png)
 
-![Signup Screen(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Signup%20Screen.png)
+![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Signup%20Screen.png)
 
 ![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Emotional%20State%20Screen.png)
 
