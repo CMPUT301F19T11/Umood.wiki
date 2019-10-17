@@ -6,6 +6,10 @@
 ![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Login%20Screen.png)
 ### Signup Screen
 ![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Signup%20Screen.png)
+### Map Screen
+![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Map%20Sceen.png)
+### Following Screen
+
 ### Add Emotional State
 ![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Emotional%20State%20Screen.png)
 ### Add Information
