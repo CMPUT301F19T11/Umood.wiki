@@ -12,19 +12,20 @@
 | Following List        |  A list of people who follow you. See Following 
 | Map                   |  An interactive map which can display your past mood event or your following's mood event
 | Emotional State       | There are 6 emotional states on our app: Happy, Sad, Fear, Angry, Boring and Anxious. Each emotional state has a corresponding color. Users have to select a emotional state when they want to add an new mood event
-| Emoticon              | Graphic icons for displaying different moods. Each mood has a icon which can be selected by users. It also display on the map. Similar to Bubble. 
 | Swap Button           | A swap button is used to change the current map. There are 2 maps in total, one is to display user's past mood event, another one is to display the most recent mood event of user's following 
 | Bottom Navigation Bar | The Navigation Bar has 3 parts: Map, Following and Profile. 
 | Floating Action Button| This button can add a new mood event for users.
 | Bubble                | Bubble is the Emotional State(eg: sad face, happy face) in our app. It will display some details if you click it. 
 | Emotion Usage Chart   | Emotion Usage Chart page has two charts. one is Bar hart, another one is Pie chart
-| Setting               | The page that let user change some configuration of our app.
+| Setting               | The page that let user change some configurations of our app.
 | Feeds                 | A timeline. It has the most recent mood events of the other participants
 | Post                  | The mood event you have posted.
 | New Following Request | If someone send you a following reques, you can either accept or reject the friend request in the New Following Request Page.
 | Add Following         | You can send following request to another user by searching their username. He/She will be added to your following list if he/she accept your following request.
 | Mood History          | Mood history is a page which displays all of your past mood.
 | Recent followers' mood | After successfully followed a user, the app can display the latest one followed user's mood event.
+| Emoticon              | Graphic icons for displaying different moods. Each mood has a icon which can be selected by users. It also display on the map. Similar to Bubble. 
+| Permission            | A message bar only shows up when other users want to follow a user. Rejecting the permission message will cancel a following attemp.
 
 
 
