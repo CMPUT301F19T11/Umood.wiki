@@ -1,7 +1,6 @@
 # Welcome to the Umood wiki!
 
 ## Introduction:
-![Logo](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Icons/logo.png)
 
 
  Umood is a simple, easy-to-use, user-friendly, attractive app with partial interaction function (a friend list which can track and share post but do not need functions to telephone each other ), and it can post, track, share users’ mood
