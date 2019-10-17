@@ -2,20 +2,21 @@
 ![Storyboard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Storyboard/StoryBoard2.png)
 
 ## Mockup
-![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Login%20Screen.png)
+### Login Screen
+![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Login%20Screen.png)
+### Signup Screen
+![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Signup%20Screen.png)
+### Add Emotional State
+![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Emotional%20State%20Screen.png)
+### Add Information
+![AddInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Add%20Information%20Sceen.png)
 
-![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Signup%20Screen.png)
+![ViewMoodEvent](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/ViewMoodEvent.png)
 
-![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Emotional%20State%20Screen.png)
+![EditEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditEmotionalState.png)
 
-![AddInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Add%20Information%20Sceen.png)
+![EditInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditInformation.png)
 
-![ViewMoodEvent](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/ViewMoodEvent.png)
+![MoodHistory Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Mood%20History.png)
 
-![EditEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/EditEmotionalState.png)
-
-![EditInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/EditInformation.png)
-
-![MoodHistory Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Mood%20History.png)
-
-![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/User%20Interface/Filter%20page.png)
+![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Filter%20page.png)
