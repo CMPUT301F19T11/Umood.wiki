@@ -16,4 +16,7 @@
 | Bottom Navigation Bar | None
 | FAB| None
 | Bubble | None
+| Emotion Usage Chart | None
+| Setting | None
+| Feeds | None
 
