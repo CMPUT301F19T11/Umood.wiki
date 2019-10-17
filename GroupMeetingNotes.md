@@ -1,5 +1,5 @@
 ## Group Meeting:
-[Group Meeting 1 Notes](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/MeetingNotes/GroupMeetting1.md)
+[Group Meeting 1 Notes](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/MeetingNotes/GroupMeeting1.md)
 
 
 
