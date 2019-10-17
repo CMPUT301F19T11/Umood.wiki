@@ -22,29 +22,23 @@
 ### Filter Screen
 ![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Filter%20page.png)
 
-
 ### Following
-![Following]
-(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
+![Following](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
 
 
 ### addfollowing
-![addfollowing]
-(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/addfollowing.png)
+![addfollowing](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/addfollowing.png)
 
 
 ### followerlist
-![followerlist]
-(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/followerlist.png)
+![followerlist](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/followerlist.png)
 
 ### Searching
-![Searching]
-(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Searching.png)
+![Searching](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Searching.png)
 
 
-### Profile
-![Profile]
-(https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Profile.png)
+### Profile:
+![Profile](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Profile.png)
 
 ### Chart:
 ![Chart](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Chart.png)
