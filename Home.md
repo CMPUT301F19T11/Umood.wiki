@@ -39,3 +39,6 @@ The main idea of this app is for understanding emotional states and triggers of 
 | Yifan Yue      | yue5      | EcouYue        |
 | Yifeng Liang   | yifeng1   | Yifengliang1   |
 | Zining Wang    | zining6   | zining6        |
+
+
+Our Trello Page: [Trello](https://trello.com/b/MokP0DZG/cmput301t11)
