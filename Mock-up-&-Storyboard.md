@@ -6,13 +6,13 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### Login Screen
 ![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Login%20Screen.png)
 ### Signup Screen
-![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Signup%20Screen.png)
+![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Signup.png)
 ### Map Screen
 ![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Map%20Sceen.png)
 ### Following Screen
-
+![Following Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
 ### Add Emotional State
-![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Emotional%20State%20Screen.png)
+![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/AddEmotionalState.png)
 ### Add Information
 ![AddInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Add%20Information%20Sceen.png)
 ### ViewMoodEvent
@@ -24,6 +24,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ![EditInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditInformation.png)
 ### MoodHistory Screen
 ![MoodHistory Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Mood%20History.png)
+
 ### Filter Screen
 ![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Filter%20page.png)
 
