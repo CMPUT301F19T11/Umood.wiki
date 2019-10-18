@@ -15,7 +15,7 @@
 | Swap Button           | A swap button is used to change the current map. There are 2 maps in total, one is to display user's past mood event, another one is to display the most recent mood event of user's following 
 | Bottom Navigation Bar | The Navigation Bar has 3 parts: Map, Following and Profile. 
 | Floating Action Button| This button can add a new mood event for users.
-| Bubble                | Bubble is the Emotional State(eg: sad face, happy face) in our app. It will display some details if you click it. 
+| Bubble                | If you click any emotional state in map, a bubble will pop up. The bubble can display username and emotion. If you click the bubble, the app will go to a page which can display more details
 | Emotion Usage Chart   | Emotion Usage Chart page has two charts. one is Bar hart, another one is Pie chart
 | Setting               | The page that let user change some configurations of our app.
 | Feeds                 | A timeline. It has the most recent mood events of the other participants
