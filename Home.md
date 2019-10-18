@@ -8,6 +8,26 @@
 
 The main idea of this app is for understanding emotional states and triggers of the public 
 
+## Table of Contents:
+- [Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
+
+- [UML Class Diagram](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/UML-Class-Diagram)
+
+- [Mockup and Storyboard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Mock-up-&-Storyboard)
+
+- [Glossary](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Glossary)
+
+- [GroupMeetingNotes](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/GroupMeetingNotes)
+
+- [TA Feedbacks](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/TA-Feedback)
+
+- [Standard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Standard)
+
+- [License](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/License)
+
+- [Information Sources](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Information-Sources)
+
+
 
 ## Contributors:
 
