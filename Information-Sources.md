@@ -4,6 +4,8 @@
 
 [Google Maps SDK for android](https://developers.google.com/maps/documentation/android-sdk/start)
 
+[Icons License](https://profile.flaticon.com/license/free)
+
 
 
 
