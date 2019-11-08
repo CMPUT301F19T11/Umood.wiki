@@ -10,13 +10,13 @@ Implemented Feature:
 - 05.01.01
 - 05.02.01
 - 05.03.01
+- 02.02.01
 
 Unimplemented Features:
 - 01.04.01
-- 02.02.01
 - 04.02.01
 - 06.01.01
-- 06.02.01
+- 06.02.01(now see a map of the mood events, but no locations)
 - 06.03.01
 
 | ID | User Needs |rationale  | Story Points | Risk Level | State
