@@ -1,1 +1,1 @@
-(Javadoc Folder)[https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/tree/master/doc/javadoc]
+[Javadoc Folder](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/tree/master/doc/javadoc)
