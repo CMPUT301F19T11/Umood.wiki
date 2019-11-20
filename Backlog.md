@@ -4,20 +4,20 @@ Implemented Feature:
 - 01.03.01
 - 01.05.01
 - 02.01.01
+- 02.02.01
 - 02.03.01
 - 03.01.01
 - 04.01.01
 - 05.01.01
 - 05.02.01
 - 05.03.01
-- 02.02.01
+- 06.01.01
+- 06.02.01(now see a map of the mood events, but no locations)
+- 06.03.01
 
 Unimplemented Features:
 - 01.04.01
 - 04.02.01
-- 06.01.01
-- 06.02.01(now see a map of the mood events, but no locations)
-- 06.03.01
 
 | ID | User Needs |rationale  | Story Points | Risk Level | State
 |---  |--- |--- |--- |--- | --- 
@@ -35,6 +35,6 @@ Unimplemented Features:
 |US 05.01.01| As a participant, I want to ask another participant to follow their most recent mood event. | So that I could have a list of my followed users’ most recent mood events, and it is sorted by date and time with the earliest on the top after permission.| 8 | High | Done
 |US 05.02.01|As a participant, I want to grant another participant permission to follow my most recent mood event. | So that other user can check what happened about my mood event and even can find the mood events’ location on the map  |8 | Medium| Done
 |US 05.03.01| As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).| Display emotional states or emoticons from mood events history that have locations on map,So that user could check the events that happened in the map.| 8 | Medium | Done
-|US 06.01.01| As a participant, I want to optionally attach my current location to a mood event. | So that I could verify all emotional states or emoticons (that are located) and usernames from my followed user's mood event. | 8 | Medium| Doing
-|US 06.02.01| As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations). | So that i could check the mood events that i submitted in mood history list. | 8 | Medium  | Doing
-|US 06.03.01| As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations). | So that i could check the mood events in my mood following list.   | 8 | Medium  | Doing
+|US 06.01.01| As a participant, I want to optionally attach my current location to a mood event. | So that I could verify all emotional states or emoticons (that are located) and usernames from my followed user's mood event. | 8 | Medium| Done
+|US 06.02.01| As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations). | So that i could check the mood events that i submitted in mood history list. | 8 | Medium  | Done
+|US 06.03.01| As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations). | So that i could check the mood events in my mood following list.   | 8 | Medium  | Done
