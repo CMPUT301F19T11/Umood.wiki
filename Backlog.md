@@ -12,7 +12,7 @@ Implemented Feature:
 - 05.02.01
 - 05.03.01
 - 06.01.01
-- 06.02.01(now see a map of the mood events, but no locations)
+- 06.02.01
 - 06.03.01
 
 Unimplemented Features:
