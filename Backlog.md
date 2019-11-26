@@ -11,13 +11,13 @@ Implemented Feature:
 - 05.01.01
 - 05.02.01
 - 05.03.01
-- 06.01.01
-- 06.02.01
-- 06.03.01
+- 06.01.01 (new)
+- 06.02.01 (new)
+- 06.03.01 (new)
+- 01.04.01 (new)
+- 04.02.01 (new) 
 
 Unimplemented Features:
-- 01.04.01
-- 04.02.01
 
 | ID | User Needs |rationale  | Story Points | Risk Level | State
 |---  |--- |--- |--- |--- | --- 
