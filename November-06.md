@@ -1,11 +1,10 @@
 ### [Reviews] What we did last week:
  - Most of us did well on their part, but there are some flaws
- - Zining Wang is always sleep at noon, and getting up at midnight. Thus, it is always hard to get response from him in time
+ - Zining Wang is always sleeping at noon, and getting up at midnight. Thus, it is always hard to get response from him in time if you text him in daytime.
  - Dongheng Li spends lots of time to sell his car last week, so he did not accomplish his part.
 
 
 ### [Sprint Planning] What we are going to do in the following week:
- 
 | Name | Task
 |---  |--- 
 | Qian Yu| US 01.02.01  As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
