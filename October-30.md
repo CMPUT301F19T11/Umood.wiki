@@ -1,12 +1,6 @@
 ### [Reviews] What we did last week:
-- The first week is mainly for preparation. We do not assign tasks to a specific team member yet, but we have some discuss about how to start.
-- Discussion:
-  1. Reference previous cmput301 example
+- we working on the tasks that we assign in the last week. some of tasks are finished. include( US 01.01.01,US 02.03.01,US 05.01.01,US 01.02.01).
 
-  2. project is divided into two parts, first part is major work in the code part.
-The other group is responsible for UI interface uml and storyboard.
-
-  3. We also discussed the preliminary flow chart on the project, we have developed a specific framework for our app.
 
 
 ### [Sprint Planning] What we are going to do in the following week:
@@ -14,7 +8,7 @@ The other group is responsible for UI interface uml and storyboard.
 | Name | Task
 |---  |--- 
 | Qian Yu| finish US 01.01.01,US 01.02.01 and did some UI works 
-| Yanpeng Cheng | UI designing with others
+| Yanpeng Cheng | UI designing with others and continue working on US 01.04.01.
 | Zining Wang|   working on  logos and icons that we need on part3.
 | Yifeng Liang |  Working together with qianyu on UI diagram
 | Yifan Yue | Undate storyboard design and backlog
@@ -25,27 +19,10 @@ The other group is responsible for UI interface uml and storyboard.
 Everyone is involved in today's discussion, Duration: 2 hours
 
 #### Discussed Question:
-- Q: Should we make an expansion button?
 
-- A: We don't need to expand the button for the time being. If you have more app functions in the future, you can try adding it.
+- Q:How to share the database online?
+- A:we need to ask Ta. 
 
-- Q: how many moduls we need in the uml diagram.
-
-- A: We currently tentatively set two modul mood and user
-
-- Q: What software do we use to draw the UI?
-
-- A: With balsamiq mockups
-
-- Q: What is the general flow of our storyboard?
-
-- A: The main page has three sections: profile, friendlist and map. The specific functions of each part will be uploaded to github.
 
 #### Summary:
-1. Things are organized roughly according to the capability that our members have. 
-
-2. Difficulties are discussed and are solved by the handwork of our team. 
-
-3. We are able to create the UML diagram, storyboard, black log according the requirements that project asks.
-
-We have clarified the task of our part2. We would have next discuss in 10.16 .
+Our group members are having a hard time designing java codes in android studio, we use qianyu’s branch on github as our master branch, and our group members are coding mostly on different time of the day, we decide we update all the codes through qianyu’s branch.Zining is doing a great job hold us together, and qianyu are able to solve the login in and sign up problems as well as firebase as i addressed last week, rest of us are working on the our java codes based on things we learned on lab this week.
