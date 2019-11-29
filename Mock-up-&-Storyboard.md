@@ -8,7 +8,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### Signup Screen
 ![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/2.jpg)
 ### Map Screen
-![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Map%20Sceen.png)
+![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/11.png)
 ![FollowingMap](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/FollowingMap.png)
 ### Following Screen
 ![Following Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
