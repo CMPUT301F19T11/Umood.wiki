@@ -6,7 +6,7 @@
 
 [UML class diagram](https://www.lucidchart.com/invitations/accept/1db20bac-821d-46a0-9747-5ce24a974700)
 
-Javadoc
+[Javadoc](https://cmput301f19t11.github.io/javadoc/index.html)
 
 [Product Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
 
