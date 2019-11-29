@@ -1,13 +1,16 @@
 ### [Reviews] What we did last week:
-- Since the last week is reading week, most of us did not work at all. Some of our plan from last week have not been accomplished yet. 
-- Hoping Dongheng Li enjoy his trip in banff without any annoying teamwork!
-- Pengcheng Yan is holding a private meeting with his friend for 5 days, so he did not work in reading week and his part has not been accomplished. Although Pengcheng and I are in the same class, I cannot know what the content of this private meeting is (A weird bug).
+#### Progress:
 - US 01.03.01 is done
 - US 06.03.01 is done
 - US 06.01.01 is done
 - US 01.01.01 is not finished
 - US 05.01.01 is not finished
 - US 05.03.01 is not finished
+#### The reason why some parts have not been finished in time
+- Since the last week is reading week, most of us did not work at all. Some of our plan from last week have not been accomplished yet. 
+- Hope Dongheng Li enjoy his trip in banff without any annoying teamwork!
+- Pengcheng Yan is holding a private meeting with his friend for 5 days, so he did not work in reading week at all and his part has not been accomplished. Although Pengcheng and I are in the same class, I cannot know what the content of this private meeting is (A weird bug).
+
 
 ### [Sprint Planning] What we are going to do in the following week:
 | Name | Taask
