@@ -15,11 +15,9 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/4.jpg)
 ### Add Information
 ![AddInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/5.jpg)
-### ViewMoodEvent
-![ViewMoodEvent](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/ViewMoodEvent%20copy%202.png)
 
 ### EditEmotionalState
-![EditEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditEmotionalState2.png)
+![EditEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/9.jpg)
 ### EditInformation Screen
 ![EditInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditInformation%20copy%202.png)
 ### MoodHistory Screen
