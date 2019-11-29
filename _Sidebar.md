@@ -14,6 +14,11 @@
 
 [Glossary](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Glossary)
 
+[Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
+
+[Extra Features](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Extra-Features)
+
+
 
 Sprint Planning and Reviews
 - [October 09](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-09)
