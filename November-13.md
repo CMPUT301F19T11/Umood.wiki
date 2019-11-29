@@ -1,4 +1,8 @@
 ### [Reviews] What we did last week:
+everyone almost finish their job US 01.03.01  US 06.03.01 US 06.01.01  US 01.01.01 US 05.01.01
+US 05.03.01
+
+
 
 ### [Sprint Planning] What we are going to do in the following week:
  
@@ -10,9 +14,20 @@
 | Yifeng Liang | US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
 | Yifan Yue | US 05.03.01 As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 | DongHeng Li |US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.
+
 ### Meeting Notes:
+Qianyu found a way to implement a interesting function that would make our app look professional and clean by implementing chart and statistic of user’s activities, other group member found it cool to add on the app.While qianyu is busing making that happen, me and ziningwang and yifeng are busy testing each of our classes, however yifan and yanpengcheng draw a better way of making test cases which is separate them by backlog.
+
 
 #### Discussed Question:
 
+Q: should we do some fun function?
+A: yes
 
 #### Summary:
+The thing we want to improve: 
+Xml file should be more organized.
+Styles are not coordiated. 
+Icons are not fit.
+Test cases are reorganized based on backlog
+
