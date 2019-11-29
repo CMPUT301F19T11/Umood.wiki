@@ -21,8 +21,8 @@ Qianyu found a way to implement a interesting function that would make our app l
 
 #### Discussed Question:
 
-Q: should we do some fun function?
-A: yes
+-Q: should we do some fun function?
+-A: yes
 
 #### Summary:
 The thing we want to improve: 
