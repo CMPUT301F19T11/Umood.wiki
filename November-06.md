@@ -1,5 +1,7 @@
 ### [Reviews] What we did last week:
- app preparation
+ - Most of us did well on their part, but there are some flaws
+ - Zining Wang is always sleep at noon, and getting up at midnight. Thus, it is always hard to get response from him in time
+ - Dongheng Li spends lots of time to sell his car last week, so he did not accomplish his part.
 
 
 ### [Sprint Planning] What we are going to do in the following week:
