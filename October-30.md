@@ -25,4 +25,4 @@ Everyone is involved in today's discussion, Duration: 2 hours
 
 
 #### Summary:
-Our group members are having a hard time designing java codes in android studio, we use qianyu’s branch on github as our master branch, and our group members are coding mostly on different time of the day, we decide we update all the codes through qianyu’s branch.Zining is doing a great job hold us together, and qianyu are able to solve the login in and sign up problems as well as firebase as i addressed last week, rest of us are working on the our java codes based on things we learned on lab this week.
+Our group are managed to start with each of our own job according to we discussed on week two, however each of us encounters our technique obstacles, and we decide together depending how much we know about the coding and knowledge  about the firebase.Overall,  we agree on working separately based on work distribution based on last week and fire- store spontaneously.
