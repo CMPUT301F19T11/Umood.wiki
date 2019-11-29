@@ -1,6 +1,11 @@
 ### [Reviews] What we did last week:
-everyone almost finish their job US 01.02.01  US 02.02.01 US 04.02.01  US 01.05.01 US 05.02.01
-US 05.03.01
+- Everyone almost finish their job.
+- US 01.02.01 is done
+- US 02.02.01 is done
+- US 04.02.01 is done
+- US 01.05.01 is done
+- US 05.02.01 is done (There are some bugs need to fix)
+- US 05.03.01 is done (There are some bugs need to fix)
 
 
 
@@ -16,19 +21,19 @@ US 05.03.01
 | DongHeng Li |US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.
 
 ### Meeting Notes:
-Qianyu found a way to implement a interesting function that would make our app look professional and clean by implementing chart and statistic of user’s activities, other group member found it cool to add on the app.While qianyu is busing making that happen, me and ziningwang and yifeng are busy testing each of our classes, however yifan and yanpengcheng draw a better way of making test cases which is separate them by backlog.
+Qian Yu found a way to implement a interesting function that would make our app look professional and clean by implementing chart and statistic of user’s activities, other group member found it cool to add on the app.While qianyu is busing making that happen, me and ziningwang and yifeng are busy testing each of our classes, however yifan and yanpengcheng draw a better way of making test cases which is separate them by backlog.
 
 
 #### Discussed Question:
 
-- Q: should we do some fun function?
+- Q: Should we do some fun function?
 
-- A: yes
+- A: Yes
 
 #### Summary:
 The thing we want to improve: 
-Xml file should be more organized.
-Styles are not coordiated. 
-Icons are not fit.
-Test cases are reorganized based on backlog
+- Xml file should be more organized.
+- Styles are not coordiated. 
+- Icons are not fit.
+- Test cases are reorganized based on backlog
 
