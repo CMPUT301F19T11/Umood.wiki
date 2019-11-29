@@ -19,6 +19,8 @@
 
 ###  TA mentor's Advice:
 1. It would be better if the marker info window is clickable.
+2.It would be better if the following username could show in window.
+
 
 ### Meeting Notes:
 
