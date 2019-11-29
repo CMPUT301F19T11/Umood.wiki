@@ -3,7 +3,7 @@ Everyone has almost done their individual work. However, our work has not been i
 
 ### [Sprint Planning] What we are going to do in the following week:
  
-| Name | Taask
+| Name | Task
 |---  |--- 
 | Qian Yu| integrating
 | Yanpeng Cheng | integrating
