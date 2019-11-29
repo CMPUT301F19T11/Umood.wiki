@@ -1,16 +1,16 @@
 ### [Reviews] What we did last week:
 #### Progress:
- - None
-#### The reason why some parts have not been finished in time
-- Since last week is a midterm week, some of us barely finish their work. some of us spend all time in preparing midterms.
-- Yifan Yue has to prepare for her Japanese midterm exam. Japanese is hard, so she has to spend all time in preparing it. She did not finish her part.
-- Zining Wang is preparing a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time, so he does not have enough time to finish his part. 
 1. US 01.02.01 is done
 2. US 02.02.01 is not finished
 3. US 04.02.01 is not finished
 4. US 01.05.01 is done
 5. US 05.02.01 is done (There are some bugs need to fix)
 6. US 05.03.01 is done (There are some bugs need to fix)
+#### The reason why some parts have not been finished in time
+- Since last week is a midterm week, some of us barely finish their work. some of us spend all time in preparing midterms.
+- Yifan Yue has to prepare for her Japanese midterm exam. Japanese is hard, so she has to spend all time in preparing it. She did not finish her part.
+- Zining Wang is preparing a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time, so he does not have enough time to finish his part. 
+
 
 
 
