@@ -6,7 +6,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### Login Screen
 ![Login Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/1.jpg)
 ### Signup Screen
-![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Signup.png)
+![Signup Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/2.jpg)
 ### Map Screen
 ![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Map%20Sceen.png)
 ![FollowingMap](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/FollowingMap.png)
