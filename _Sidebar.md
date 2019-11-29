@@ -1,19 +1,20 @@
-# Part4
+### Part4
 
-## Addressing feedback
+[Home](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki)
 
-## Code Base of Prototype
+[User Interface Mockups and Storyboards](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Mock-up-&-Storyboard)
 
-## Code Documentation
-- Javadoc
+[UML class diagram](https://www.lucidchart.com/invitations/accept/1db20bac-821d-46a0-9747-5ce24a974700)
 
-## Test Cases
+Javadoc
 
-## Object-Oriented Design
-- UML class diagram
+[Product Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
 
-## Product Backlog
+Sprint Planning and Reviews
 
-## User Interface Mockups and Storyboards
+Addressing feedback
+- [TA Feedback 1](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/TA_Feedback/feedback1.md)
 
-## Sprint Planning and Reviews
+- [TA Feedback 2](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/TA_Feedback/feedback2.md)
+
+- [TA Feedback 3](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/TA_Feedback/feedback3.md)
