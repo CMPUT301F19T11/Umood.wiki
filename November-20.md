@@ -1,5 +1,5 @@
 ### [Reviews] What we did last week:
-the last few weeks, everyone of our group members have tried their best to accomplished the tasks that assigned to them
+the last few weeks, everyone of our group members have tried their best to accomplished the tasks that assigned to them include (US 01.03.01 US 06.03.01 US 06.01.01 US 01.01.01 US 05.01.01 US 05.03.01
 ### [Sprint Planning] What we are going to do in the following week:
  
 | Name | Taask
