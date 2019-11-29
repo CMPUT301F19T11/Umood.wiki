@@ -27,7 +27,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Filter%20page.png)
 
 ### Following
-![Following](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
+![Following](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/16.jpg)
 
 
 ### followerlist
