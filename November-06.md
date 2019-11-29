@@ -1,8 +1,7 @@
 ### [Reviews] What we did last week:
  - Most of us did well on their part, but there are some flaws
  - Zining Wang is always sleeping at noon, and getting up at midnight. Thus, it is always hard to get response from him in time if you text him in daytime.
- - Dongheng Li spends lots of time to sell his car last week, so he did not accomplish his part.
-
+ - Dongheng Li spends lots of time in selling his car last week, so he did not accomplish his part. Hoping he got a good deal.
 
 ### [Sprint Planning] What we are going to do in the following week:
 | Name | Task
