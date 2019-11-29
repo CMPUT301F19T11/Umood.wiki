@@ -1,13 +1,14 @@
 ### [Reviews] What we did last week:
-- US 01.02.01 is done
-- US 02.02.01 is not finished
-- US 04.02.01 is not finished
-- US 01.05.01 is done
-- US 05.02.01 is done (There are some bugs need to fix)
-- US 05.03.01 is done (There are some bugs need to fix)
 - Since last week is a midterm week, some of us barely finish their work, some of us did not work at all.
 - Yifan yue has to prepare for her midterm exam, so she did not finish her part
 - Zining Wang needs to prepare a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time. so he did not finish his part.
+1. US 01.02.01 is done
+2. US 02.02.01 is not finished
+3. US 04.02.01 is not finished
+4. US 01.05.01 is done
+5. US 05.02.01 is done (There are some bugs need to fix)
+6. US 05.03.01 is done (There are some bugs need to fix)
+
 
 
 
