@@ -18,7 +18,7 @@
 | DongHeng Li |helping with qianyu and yifan on UML diagram and backlog
 
 ###  TA mentor's Advice:
-1. It would be better if the marker info windows is clickable.
+1. It would be better if the marker info window is clickable.
 
 ### Meeting Notes:
 
