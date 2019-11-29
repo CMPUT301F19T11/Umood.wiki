@@ -5,12 +5,12 @@ Everyone has almost done their individual work. However, our work has not been i
  
 | Name | Task
 |---  |--- 
-| Qian Yu| US 01.02.01  
-| Yanpeng Cheng | US 01.05.01 
-| Zining Wang| US 02.02.01 
-| Yifeng Liang | US 03.01.01 
-| Yifan Yue | US 04.02.01
-| DongHeng Li | US 05.02.01
+| Qian Yu| 
+| Yanpeng Cheng |  
+| Zining Wang| 
+| Yifeng Liang |  
+| Yifan Yue | 
+| DongHeng Li | 
 
 
 
