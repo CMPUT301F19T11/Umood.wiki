@@ -1,5 +1,5 @@
 ### [Reviews] What we did last week:
- we almost finish all jave function of our app. 
+ We almost finish all jave function of our app. 
 
 ### [Sprint Planning] What we are going to do in the following week:
  
