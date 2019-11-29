@@ -1,6 +1,7 @@
 ### [Reviews] What we did last week:
 
 - Yifeng Liang is a master player in Onmyoji(an video game on iOS platform), and already spent 2000 bucks buying items for this game. Last week, he is trying to be the first at an arena of Onmyoji, which takes lots of time. And he do not have enough time to finish his part
+- Yifan Yue was trying to learn Japanese by watching One piece(an animation). However, this animation is too attractive, so she forgot to do her part. 
 
 1. US 01.01.01 is done
 2. US 02.03.01 is done
