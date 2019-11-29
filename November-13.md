@@ -7,6 +7,9 @@
 - US 05.02.01 is done (There are some bugs need to fix)
 - US 05.03.01 is done (There are some bugs need to fix)
 
+###  TA mentor's Advice:
+Reading Week, no Lab
+
 
 
 ### [Sprint Planning] What we are going to do in the following week:
