@@ -1,5 +1,11 @@
 ### [Reviews] What we did last week:
-- we working on the tasks that we assign in the last week. some of tasks are finished. include( US 01.01.01,US 02.03.01,US 05.01.01,US 01.02.01).
+
+- Yifeng Liang is a master player in Onmyoji(an video game on iOS platform), and already spent 2000 bucks buying items for this game. Last week, he is trying to be the first at an arena of Onmyoji, which takes lots of time. And he do not have enough time to finish his part
+
+1. US 01.01.01 is done
+2. US 02.03.01 is done
+3. US 05.01.01 is done
+4. US 01.02.01 is done
 
 
 
