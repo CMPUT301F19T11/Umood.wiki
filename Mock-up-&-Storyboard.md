@@ -21,7 +21,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### EditInformation Screen
 ![EditInformation Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/EditInformation%20copy%202.png)
 ### MoodHistory Screen
-![MoodHistory Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Mood%20History.png)
+![MoodHistory Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/15.jpg)
 
 ### Filter Screen
 ![Filter Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Filter%20page.png)
