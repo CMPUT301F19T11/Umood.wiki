@@ -4,13 +4,12 @@
  
 | Name | Taask
 |---  |--- 
-| Qian Yu| Majority of the UML diagram, Help team member to setup on github
-| Yanpeng Cheng | UI designing with others
-| Zining Wang| UI designing and setting logos and icons
-| Yifeng Liang |  Working together with qianyu on UML diagram
-| Yifan Yue | Storyboard design and backlog
-| DongHeng Li |helping with qianyu and yifan on UML diagram and backlog
-
+| Qian Yu| US 01.03.01 As a participant, I want to view a given mood event and all its available details.
+| Yanpeng Cheng | US 06.03.01 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).
+| Zining Wang| US 05.01.01 As a participant, I want to ask another participant to follow their most recent mood event.
+| Yifeng Liang | US 01.01.01 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
+| Yifan Yue | US 05.03.01 As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+| DongHeng Li |US 06.01.01 As a participant, I want to optionally attach my current location to a mood event.
 ### Meeting Notes:
 
 #### Discussed Question:
