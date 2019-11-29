@@ -1,6 +1,6 @@
 ## Storyboard
-![Storyboard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Storyboard/Umood%20copy%203(new).png)
-Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Storyboard/Umood%20copy%203(new).png)
+![Storyboard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Storyboard/Storyboard-4.png)
+Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/Storyboard/Storyboard-4.png)
 
 ## Mockup
 ### Login Screen
