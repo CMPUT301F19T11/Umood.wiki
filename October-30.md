@@ -26,8 +26,8 @@ Everyone is involved in today's discussion, Duration: 2 hours
 
 #### Discussed Question:
 
-- Q:How to share the database online?
-- A:we need to ask Ta. 
+- Q: How to share the database online?
+- A: We need to ask TA mentor. 
 
 
 #### Summary:
