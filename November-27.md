@@ -24,9 +24,9 @@ Moving on with final coding and testing , our app is nicely finished and it runs
 
 #### Discussed Question:
 
-- Q:In the presentation, should we use ppt and video to should our app.
+- Q: In the presentation, should we use sldes and video to present our app.
 
-- A:No, because that would take so many times, we need focus on our app, instead of presentation.
+- A: No, because that would take a long time, we need to focus on our app.
 
 
 #### Summary:
