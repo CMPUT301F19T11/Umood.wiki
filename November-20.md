@@ -1,5 +1,5 @@
 ### [Reviews] What we did last week:
-- Since the last week is reading week, most of us did not work at all. Our plan from last week have not been accomplished yet.
+- Since the last week is reading week, most of us did not work at all (Hoping Dongheng Li is enjoying his vacation without any annoying teamwork!). Some of our plan from last week have not been accomplished yet.
 - US 01.03.01 is done
 - US 06.03.01 is done
 - US 06.01.01 is done
