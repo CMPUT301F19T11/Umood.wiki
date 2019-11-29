@@ -10,6 +10,11 @@ Javadoc
 
 [Product Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
 
+[Information Sources](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Information-Sources)
+
+[Glossary] (https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Glossary)
+
+
 Sprint Planning and Reviews
 
 Addressing feedback
