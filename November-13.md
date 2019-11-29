@@ -1,7 +1,7 @@
 ### [Reviews] What we did last week:
 - Since last week is a midterm week, some of us barely finish their work, some of us did not work at all.
 - Yifan Yue has to prepare for her midterm exam, so she did not finish her part
-- Zining Wang needs to prepare a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time. so he did not finish his part.
+- Zining Wang needs to prepare a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time. so he did not finish his part. ( Zining explans that the gift he prepares is 'pro git'( a github tutorial book), and he is teaching his girlfriend how to use github on her birthday!)
 1. US 01.02.01 is done
 2. US 02.02.01 is not finished
 3. US 04.02.01 is not finished
