@@ -3,7 +3,7 @@
 ### Firestore:
 [Firestore Tutorial](https://firebase.google.com/docs/firestore)
 
-### Googal Map:
+### Google Map:
 [Google Maps SDK for android](https://developers.google.com/maps/documentation/android-sdk/start)
 
 
