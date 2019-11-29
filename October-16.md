@@ -5,12 +5,12 @@ Everyone has almost done their individual work. However, our work has not been i
  
 | Name | Task
 |---  |--- 
-| Qian Yu| Integration works with others
-| Yanpeng Cheng |  Integration works with others
-| Zining Wang| Integration works with others
-| Yifeng Liang |  Integration works with others
-| Yifan Yue | Integration works with others
-| DongHeng Li | Integration works with others
+| Qian Yu| Integrating works with others
+| Yanpeng Cheng |  Integrating works with others
+| Zining Wang| Integrating works with others
+| Yifeng Liang |  Integrating works with others
+| Yifan Yue | Integrating works with others
+| DongHeng Li | Integrating works with others
 
 
 
