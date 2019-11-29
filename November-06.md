@@ -2,6 +2,7 @@
  - Most of us did well on their part, but there are some flaws
  - Zining Wang is always sleeping at noon, and getting up at midnight. Thus, it is always hard to get response from him in time if you text him in daytime.
  - Dongheng Li spends lots of time in selling his car last week, so he did not accomplish his part. Hoping he got a good deal.
+- PengCheng Yan is working on 291 group project. He set a higher priority for his 291 group project since he found that SQL is more interesting than android project 
 
 ### [Sprint Planning] What we are going to do in the following week:
 | Name | Task
