@@ -12,7 +12,7 @@ Javadoc
 
 [Information Sources](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Information-Sources)
 
-[Glossary] (https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Glossary)
+[Glossary](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Glossary)
 
 
 Sprint Planning and Reviews
