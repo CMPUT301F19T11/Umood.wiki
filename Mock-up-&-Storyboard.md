@@ -37,8 +37,8 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### followerlist
 ![followerlist](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/6.jpg)
 
-### Searching
-![Searching](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Searching.png)
+### Request
+![Request](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/13.jpg)
 
 
 ### Profile:
