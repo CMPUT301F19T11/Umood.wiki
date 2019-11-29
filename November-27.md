@@ -10,7 +10,12 @@
 | Zining Wang| working on UI and record files. 
 | Yifeng Liang |  Working together with zining on UI
 | Yifan Yue | Storyboard design and backlog
-| DongHeng Li |helping with qianyu and yifan on UML acklog
+| DongHeng Li |helping with qianyu and yifan on UML backlog
+
+###  TA mentor's Advice:
+1. When swap button is clicked, is the map displaying marks from your mood event? or your following users' mood event? Make it clear.
+2. If I am browsing my following users' mood event, his/her username should be shown.
+3. We are encourged to make some extra features.
 
 ### Meeting Notes:
 
