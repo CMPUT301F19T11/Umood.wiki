@@ -1,6 +1,15 @@
+### [Reviews] What we did last week:
+- The first week is mainly for preparation. We do not assign tasks to a specific team member yet, but we have some discuss about how to start.
+- Discussion:
+  1. Reference previous cmput301 example
+
+  2. project is divided into two parts, first part is major work in the code part.
+The other group is responsible for UI interface uml and storyboard.
+
+  3. We also discussed the preliminary flow chart on the project, we have developed a specific framework for our app.
 
 
-### What we are going to do in the following week:
+### [Sprint Planning] What we are going to do in the following week:
  
 | Name | Taask
 |---  |--- 
