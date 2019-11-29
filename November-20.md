@@ -8,7 +8,6 @@
 - US 05.03.01 is not finished
 
 ### [Sprint Planning] What we are going to do in the following week:
- 
 | Name | Taask
 |---  |--- 
 | Qian Yu| US 06.02.01  As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).
@@ -17,6 +16,9 @@
 | Yifeng Liang |  Working together with zining on ui
 | Yifan Yue |  undate Storyboard design and backlog
 | DongHeng Li |helping with qianyu and yifan on UML diagram and backlog
+
+###  TA mentor's Advice:
+1. It would be better if the marker info windows is clickable.
 
 ### Meeting Notes:
 
