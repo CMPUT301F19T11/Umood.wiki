@@ -1,7 +1,7 @@
 ### [Reviews] What we did last week:
 - Since last week is a midterm week, some of us barely finish their work, some of us spend all time in preparing midterms.
-- Yifan Yue has to prepare for her Japanese midterm exam. Japanese is hard, so she did not finish her part
-- Zining Wang needs to prepare a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time. so he did not finish his part. 
+- Yifan Yue has to prepare for her Japanese midterm exam. Japanese is hard, so she has to spend all time in preparing it. She did not finish her part.
+- Zining Wang needs to prepare a well-designed gift for his girlfriends' birthday. And of course, It takes lots of time, so he did not finish his part. 
 1. US 01.02.01 is done
 2. US 02.02.01 is not finished
 3. US 04.02.01 is not finished
