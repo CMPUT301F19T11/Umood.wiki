@@ -30,10 +30,6 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ![Following](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
 
 
-### addfollowing
-![addfollowing](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/addfollowing.png)
-
-
 ### followerlist
 ![followerlist](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/6.jpg)
 
