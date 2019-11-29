@@ -10,7 +10,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ### Map Screen
 ![Map Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/11.jpg)
 ### Following Screen
-![Following Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Following.png)
+![Following Screen](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/)
 ### Add Emotional State
 ![AddEmotionalState](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/4.jpg)
 ### Add Information
@@ -42,7 +42,7 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 
 
 ### Profile:
-![Profile](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Profile.png)
+![Profile](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/7.jpg)
 
 ### Chart:
 ![Chart](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/8.jpg)
