@@ -11,14 +11,14 @@ The other group is responsible for UI interface uml and storyboard.
 
 ### [Sprint Planning] What we are going to do in the following week:
  
-| Name | Taask
+| Name | Task
 |---  |--- 
-| Qian Yu| Majority of the UML diagram, Help team member to setup on github
+| Qian Yu| finish US 01.01.01,US 01.02.01 and did some UI works 
 | Yanpeng Cheng | UI designing with others
-| Zining Wang| UI designing and setting logos and icons
-| Yifeng Liang |  Working together with qianyu on UML diagram
-| Yifan Yue | Storyboard design and backlog
-| DongHeng Li |helping with qianyu and yifan on UML diagram and backlog
+| Zining Wang|   working on  logos and icons that we need on part3.
+| Yifeng Liang |  Working together with qianyu on UI diagram
+| Yifan Yue | Undate storyboard design and backlog
+| DongHeng Li |helping with qianyu on UI works.
 
 ### Meeting Notes:
 
