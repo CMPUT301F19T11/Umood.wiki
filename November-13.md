@@ -14,7 +14,7 @@
 
 ### [Sprint Planning] What we are going to do in the following week:
  
-| Name | Taask
+| Name | Task
 |---  |--- 
 | Qian Yu| US 01.03.01 As a participant, I want to view a given mood event and all its available details.
 | Yanpeng Cheng | US 06.03.01 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).
