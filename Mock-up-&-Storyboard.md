@@ -47,10 +47,10 @@ Original Picture(Higher resolution): [StoryBoard](https://github.com/CMPUT301F19
 ![Profile](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Profile.png)
 
 ### Chart:
-![Chart](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Chart.png)
+![Chart](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/8.jpg)
 
 ### Feeds:
-![Feeds](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Feeds.png)
+![Feeds](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/10.jpg)
 
 ### Setting:
-![Setting](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/mockup/Setting.png)
+![Setting](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/blob/master/doc/UI_files/new%20mockup/12.jpg)
