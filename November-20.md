@@ -1,6 +1,6 @@
 ### [Reviews] What we did last week:
 - Since the last week is reading week, most of us did not work at all. Some of our plan from last week have not been accomplished yet. 
-- Hoping Dongheng Li is enjoying his vacation without any annoying teamwork!
+- Hoping Dongheng Li is enjoying his trip in banff without any annoying teamwork!
 - Pengcheng Yan is holding a private meeting with his friend for 5 days, so he did not work in reading week and his part has not been accomplished. Although Pengcheng and I are in the same class, I cannot know what the content of this private meeting is (A weird bug).
 - US 01.03.01 is done
 - US 06.03.01 is done
