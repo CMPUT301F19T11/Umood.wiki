@@ -24,13 +24,13 @@ Sprint Planning and Reviews
 
 - [October 30](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-30)
 
-- [November 06](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-16)
+- [November 06](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/November-06)
 
-- [November 13](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-16)
+- [November 13](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/November-13)
 
-- [November 20](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-16)
+- [November 20](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/November-20)
 
-- [November 27](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/October-16)
+- [November 27](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/November-27)
 
 
 
