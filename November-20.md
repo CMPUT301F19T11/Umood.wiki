@@ -1,5 +1,11 @@
 ### [Reviews] What we did last week:
-the last few weeks, everyone of our group members have tried their best to accomplished the tasks that assigned to them include (US 01.03.01 US 06.03.01 US 06.01.01 US 01.01.01 US 05.01.01 US 05.03.01).
+- Since the last week is reading week, most of us did not work at all. Our plan from last week have not been accomplished yet.
+- US 01.03.01 is done
+- US 06.03.01 is done
+- US 06.01.01 is done
+- US 01.01.01 is not finished
+- US 05.01.01 is not finished
+- US 05.03.01 is not finished
 
 ### [Sprint Planning] What we are going to do in the following week:
  
@@ -18,9 +24,9 @@ this week we finish our first edition of the app, it has all the basic functions
 
 #### Discussed Question:
 
-- Q:should we make a pie chart and bar chart
-- A: yes we should
+- Q: Should we make a pie chart and bar chart
+- A: Yes we should
 
 
 #### Summary:
-we designed it to a pie chart and the bar graph that shows clearly how user mood varies.
+We designed it to a pie chart and the bar graph that shows clearly how user mood varies.
