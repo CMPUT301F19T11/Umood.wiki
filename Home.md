@@ -11,7 +11,7 @@ The main idea of this app is for understanding emotional states and triggers of 
 ## Table of Contents:
 - [Backlog](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Backlog)
 
-- [UML Class Diagram](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/UML-Class-Diagram)
+- [UML Class Diagram](https://www.lucidchart.com/documents/edit/ed75e245-c4fa-426f-8632-95e1dc5d0d0f?shared=true&)
 
 - [Mockup and Storyboard](https://github.com/CMPUT301F19T11/RoadToFullStackDeveloper/wiki/Mock-up-&-Storyboard)
 
